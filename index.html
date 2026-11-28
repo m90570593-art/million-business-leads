@@ -1,1 +1,71 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Million Business Leads</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+  text-align: center;
+}
+header { padding: 30px 15px; }
+h1 { font-size: 34px; }
+main { padding: 25px; }
+input, button {
+  padding: 14px;
+  margin: 8px;
+  border-radius: 8px;
+  border: 0;
+  max-width: 90%;
+}
+button {
+  background: #d8b56d;
+  color: #111;
+  font-weight: bold;
+}
+.card {
+  background: #202d40;
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 15px;
+  max-width: 500px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Million Business Leads</h1>
+<p>Discover opportunities. Connect with customers.</p>
+</header>
+<main>
+<div class="card">
+<h2>Find Your Potential Customers</h2>
+<p>Start discovering relevant business prospects.</p>
+<input id="industry" placeholder="Business industry">
+<input id="country" placeholder="Target country">
+<br>
+<button onclick="search()">Find prospects</button>
+<p id="result"></p>
+</div>
+</main>
+<script>
+function search() {
+ const industry = document.getElementById('industry').value.trim();
+ const country = document.getElementById('country').value.trim();
+ if (!industry || !country) {
+   document.getElementById('result').textContent =
+   'Enter an industry and country first.';
+   return;
+ }
+ document.getElementById('result').textContent =
+ 'Search criteria saved: ' + industry + ' in ' + country +
+ '. Prospect discovery integration is not connected yet.';
+}
+</script>
+</body>
+</html>
