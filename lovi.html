@@ -1,1 +1,19 @@
 
+// Preview: this session config drives the Preview chat.
+// Click a highlighted parameter to allow-list toolkits, tools, auth configs, or connected accounts.
+// Docs: https://docs.composio.dev/docs/quickstart
+
+import { Composio } from "@composio/core";
+
+const testUserId = "pg-test-17b0d87e-023e-475b-bd78-3572a383fb3d";
+const composio = new Composio();
+
+const session = await composio.create(testUserId, {
+  // toolkits: all toolkits enabled
+  // tools: all tools in each toolkit
+  // authConfigs: default per toolkit
+  // connectedAccounts: default per toolkit
+  manageConnections: {
+    waitForConnections: true
+  },
+});
